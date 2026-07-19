@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Back Forty Land</title>
+<meta name="description" content="Call, text, or write to Back Forty Land about the offer letter on your North Carolina property. (984) 229-8528 — you'll hear back within one business day.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600&family=Zilla+Slab:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Back Forty Land home">
+      <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><rect x="1" y="1" width="24" height="24" fill="#1f3a2a" rx="3"/><path d="M6 18 L6 9 L13 5 L20 9 L20 18" fill="none" stroke="#f5f4ee" stroke-width="2" stroke-linejoin="round"/><path d="M3 21 L23 21" stroke="#b0532d" stroke-width="2.5"/></svg>
+      Back Forty Land
+    </a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="how-it-works.html">How it works</a>
+      <a href="contact.html" class="current">Contact</a>
+      <a class="phone-link" href="tel:+19842298528">(984) 229-8528</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="section">
+    <div class="wrap contact-grid">
+      <div class="contact-card">
+        <h2>The fastest way is a call or a text</h2>
+        <a class="big-phone" href="tel:+19842298528">(984) 229-8528</a>
+        <p>You&rsquo;ll reach Matthew, or you&rsquo;ll hear back within one business day. Texting works fine &mdash; a lot of folks just text a photo of their letter, and that does the job.</p>
+        <p>Prefer email? Write to <a href="mailto:matt@backfortyland.com">matt@backfortyland.com</a>.</p>
+        <p>If you have the letter, the reference number on it pulls your property up in seconds. If not, the county your land is in plus your name is plenty.</p>
+      </div>
+      <div>
+        <h2 style="font-size:1.5rem">Or send a message here</h2>
+        <form action="https://formsubmit.co/matt@backfortyland.com" method="POST">
+          <input type="hidden" name="_subject" value="Website message — Back Forty Land">
+          <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+          <div class="field">
+            <label for="f-name">Your name</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="f-phone">Phone number <span class="opt">(best way to reach you)</span></label>
+            <input id="f-phone" name="phone" type="tel" autocomplete="tel" required>
+          </div>
+          <div class="field">
+            <label for="f-ref">Reference number from your letter <span class="opt">(if handy)</span></label>
+            <input id="f-ref" name="letter_reference" type="text">
+          </div>
+          <div class="field">
+            <label for="f-county">County your land is in <span class="opt">(optional)</span></label>
+            <input id="f-county" name="county" type="text">
+          </div>
+          <div class="field">
+            <label for="f-msg">Anything you want to tell or ask us <span class="opt">(optional)</span></label>
+            <textarea id="f-msg" name="message"></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">Send message</button>
+          <p class="form-note">We reply within one business day. Sending a message doesn&rsquo;t commit you to anything &mdash; it just starts the conversation.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <p><strong>Back Forty Land</strong></p>
+      <p>A family-run North Carolina land company. We buy rural acreage for cash, as-is, with no cost to the seller.</p>
+      <p class="footer-fine">We are land buyers purchasing for ourselves, not a real estate brokerage, and we don&rsquo;t represent sellers. Offers are researched from county public records and verified before closing.</p>
+    </div>
+    <div>
+      <p><strong>Reach us</strong></p>
+      <p>Call or text: <a href="tel:+19842298528">(984) 229-8528</a><br>
+      Email: <a href="mailto:matt@backfortyland.com">matt@backfortyland.com</a></p>
+      <p class="footer-fine">Have your letter handy? The reference number helps us pull up your property faster.</p>
+    </div>
+  </div>
+</footer>
+
+<div class="callbar"><a href="tel:+19842298528">Call or text (984) 229-8528</a></div>
+
+</body>
+</html>

@@ -233,6 +233,24 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .step-detail p { margin-bottom: 0.8rem; }
 .step-detail .fine { font-size: 0.92rem; color: var(--timber); }
 
+.accept-band {
+  margin-top: 2.2rem;
+  background: var(--paper);
+  border: 1px solid var(--rule);
+  border-left: 4px solid var(--gold);
+  border-radius: 6px;
+  padding: 1.4rem 1.6rem;
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.accept-band strong { display: block; font-family: var(--display); font-size: 1.2rem; color: var(--pine); margin-bottom: 0.2rem; }
+.accept-band span { font-size: 0.95rem; max-width: 38em; display: block; }
+.accept-band .btn { flex: none; }
+.no-letter { border-top: 1px solid var(--rule); padding-top: 1rem; font-size: 0.98rem; }
+
 /* who we are */
 .who-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: start; }
 .who-grid p { margin-bottom: 1rem; max-width: 36em; }
@@ -305,6 +323,10 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .contact-card a { color: var(--oat); }
 
 form .field { margin-bottom: 1.1rem; }
+fieldset.intent { border: 1.5px solid var(--survey); border-radius: 4px; padding: 0.9rem 1rem 0.6rem; }
+fieldset.intent legend { font-weight: 600; font-size: 0.95rem; color: var(--pine); padding: 0 0.4rem; }
+label.radio { display: flex; gap: 0.55rem; align-items: baseline; font-weight: 400; margin-bottom: 0.5rem; font-size: 1rem; }
+label.radio input { width: auto; accent-color: var(--gold-strong); }
 form label {
   display: block;
   font-weight: 600;
